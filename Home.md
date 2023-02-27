@@ -10,9 +10,9 @@ Documentation for upcoming Hackathon April 7th & 8th 2023
 * ir
 
 # QT Sensors
-* Air Quality Sensor
-> * [PMSA003I PM2.5](https://github.com/ubopod/ubo-sdk/wiki/Adafruit-Air-Quality-Sensor)
-* Temperature & Humidity
+* [Air Quality Sensor](https://github.com/ubopod/ubo-sdk/wiki/Adafruit-Air-Quality-Sensor)
+> * PMSA003I PM2.5
+* [Temperature & Humidity](https://github.com/ubopod/ubo-sdk/wiki/Adafruit-Temperature-Humidity-Sensor)
 > * Si7021 (adafruit-circuitpython-si7021)
 > * AHT20 (adafruit-circuitpython-ahtx0)
 > * SHT40 (adafruit-circuitpython-sht4x)
