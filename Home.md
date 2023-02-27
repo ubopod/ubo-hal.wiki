@@ -13,7 +13,7 @@ Documentation for upcoming Hackathon April 7th & 8th 2023
 * Air Quality Sensor
 > * [PMSA003I PM2.5](https://github.com/ubopod/ubo-sdk/wiki/Adafruit-Air-Quality-Sensor)
 * Temperature & Humidity
-> * AHT20
-> * SHT40
+> * Si7021 (adafruit-circuitpython-si7021)
+> * AHT20 (adafruit-circuitpython-ahtx0)
+> * SHT40 (adafruit-circuitpython-sht4x)
 > * HTU31-D
-> * Si7021
