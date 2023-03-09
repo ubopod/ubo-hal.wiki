@@ -9,24 +9,20 @@ Visual Studio Code
 
 # Overview
 
-To develop and write programs on Raspberry Pi or (other single board computers), it is convenient to be able to edit, debug, and run the target code directly from your laptop or personal computer, without having to connect a mouse/keyboard and monitor to your Pi. 
+To develop and write programs on Raspberry Pi or (other single board computers), it would be convenient to edit, debug, and run the target code directly from your laptop or personal computer, without having to connect a mouse/keyboard and monitor to your Pi. 
 
-Of course one quite popular approach is to use SSH but it has several shortcomings: 
-1. to move files back and forth you have to use scp (secure copy) which can slow down the workflow 
-2. You are limited to using vi/vim, nano, emacs for writing/editing your code 
+Of course one quite popular approach is to use SSH but it has several shortcomings for development: 
+1. To move files back and forth, you have to use `scp` (secure copy) which can slow down the workflow 
+2. You are limited to using `vi/vim`, `nano`, `emacs` for writing/editing your code 
 3. You don't get the full advantage of a debugger / IDE
 
-This tutorial specifically focuses on the Raspberry Pi 4 (Raspbian OS, 32 and 64-bit) and explains how you can streamline your work environment by using Visual Studio Code and a plug-in called Remote -SSH. With this setup, you do not need to connect a separate mouse and keyboard to your Raspberry Pi, and you can use your laptop (Mac/Windows/Linux) to write, edit, debug, and run your programs on Raspberry Pi with full capability of VS Code IDE. 
+This tutorial specifically focuses on the Raspberry Pi 4 (Raspbian OS, 32 and 64-bit) and explains how you can streamline your work environment by using Visual Studio Code and a plug-in called Remote-SSH. With this setup, you do not need to connect a separate mouse and keyboard to your Raspberry Pi, and you can use your laptop (Mac/Windows/Linux) to write, edit, debug, and run your programs on Raspberry Pi with full capability of VS Code IDE. 
 
 We found this workflow so convenient at Ubo that we ended up adopting it as our main way of coding and running our code on Ubo Pods. 
 
-After a brief introduction on VS code and its plug-in for Remote SSH, we will see the details of installation specific to these platforms. 
+# Setup
 
-We will also show you how to verify that the installation is working properly on Raspberry Pi 4 or Linux.
-
-# Introduction
-
-## Visual Studio Code
+## Install Visual Studio Code
 
 Visual Studio Code (VS Code) is a popular, free, open-source code editor developed by Microsoft. It has quickly become one of the most popular code editors in the developer community due to its ease of use, powerful features, and extensive customization options.
 
@@ -34,7 +30,7 @@ This tutorial will provide an overview of Visual Studio Code and its features, a
 
 We will cover everything from installation to advanced features such as debugging, testing, and version control.
 
-## Remote -SSH
+## Add Remote-SSH Extension
 
 The Remote SSH plug-in provided in Visual Studio Code allows you to work with a remote machine or device as if it were your local machine. 
 
@@ -53,12 +49,6 @@ You will also need to install the plug-in in Visual Studio Code and configure it
 Once the plug-in is installed and configured, you can open the remote file system, edit files, run and debug code, and access the remote terminal directly from within Visual Studio Code. 
 
 This makes it much easier to develop and debug code for embedded systems, as you can do everything from within a single, integrated development environment.
-
-# Installing Visual Studio Code
-
-
-
-## Notes:
 
 ## Install Remote SSH extension
 
