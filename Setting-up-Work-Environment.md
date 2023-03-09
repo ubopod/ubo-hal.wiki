@@ -22,13 +22,17 @@ We found this workflow so convenient at Ubo that we ended up adopting it as our 
 
 # Setup
 
+In this section, we walk you through the steps to setup and configure this environment.  
+
 ## Install Visual Studio Code
 
 Visual Studio Code (VS Code) is a popular, free, open-source code editor developed by Microsoft. It has quickly become one of the most popular code editors in the developer community due to its ease of use, powerful features, and extensive customization options.
 
-This tutorial will provide an overview of Visual Studio Code and its features, as well as step-by-step instructions on how to use it effectively for web development, Python, and other programming languages. 
+To setup VS Code on your machine, download the installer for your target operating system from [here](https://code.visualstudio.com/download).
 
-We will cover everything from installation to advanced features such as debugging, testing, and version control.
+Once download is completed, follow the instructions posted [here](https://code.visualstudio.com/docs/setup/setup-overview
+) to install and run VS Code. 
+
 
 ## Add Remote-SSH Extension
 
