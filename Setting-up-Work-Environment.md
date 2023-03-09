@@ -1,9 +1,9 @@
 # Visual Code and SSH remote Access
 
 Created: March 8, 2023 6:25 PM
-Creator (indiv):: https://www.notion.so/JP-ac6d959da5974db5b54307f18946213f
+Creator: JP Sainfeld
 
-![Visual Studio Code ](Visual%20Code%20and%20SSH%20remote%20Access%20adbfb3e937684033bbba727011278082/visual-studio-code.png)
+![Visual Studio Code ](./visual-studio-code.png)
 
 Visual Studio Code 
 
