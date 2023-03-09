@@ -1,9 +1,3 @@
-# Visual Code and SSH remote Access
-
-Created: March 8, 2023 6:25 PM
-
-Creator: JP Sainfeld
-
 # Overview
 
 To develop and write programs on Raspberry Pi or (other single board computers), it would be convenient to edit, debug, and run the target code directly from your laptop or personal computer, without having to connect a mouse/keyboard and monitor to your Pi. 
