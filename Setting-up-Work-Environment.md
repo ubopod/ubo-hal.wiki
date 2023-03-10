@@ -6,6 +6,7 @@ Of course one quite popular approach is to use SSH but it has several shortcomin
 1. To move files back and forth, you have to use `scp` (secure copy) which can slow down the workflow 
 2. You are limited to using `vi/vim`, `nano`, `emacs` for writing/editing your code 
 3. You don't get the full advantage of a debugger / IDE
+4. You can keep your Github credentials on your local machine 
 
 This tutorial specifically focuses on the Raspberry Pi 4 (Raspbian OS, 32 and 64-bit) and explains how you can streamline your work environment by using [Visual Studio Code](https://code.visualstudio.com/) and a plug-in called [Remote-SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh). With this setup, you do not need to connect a separate mouse/keyboard/monitor to your Raspberry Pi, and you can use your laptop (Mac/Windows/Linux) to write, edit, debug, and run your programs on Raspberry Pi (even remotely) with full capability of VS Code IDE. 
 
