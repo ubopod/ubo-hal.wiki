@@ -18,4 +18,3 @@ Documentation for upcoming Hackathon April 7th & 8th 2023
 > * SHT40 (adafruit-circuitpython-sht4x)
 > * HTU31-D
 
-Test 
