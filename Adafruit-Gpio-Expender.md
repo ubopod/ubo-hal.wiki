@@ -25,9 +25,8 @@ The easiest way to do this is by using pip.
 
 Open up a terminal on your Raspberry Pi and type in the following command:
 
-```cpp
+
 ***pip3 install adafruit-aw9523***
-```
 
 This will install the latest version of the adafruit_aw9523 library and any dependencies that it requires.
 
@@ -48,67 +47,64 @@ Now that we have installed the adafruit_aw9523 library and wired up the AW9523 t
 
 The first thing we need to do is import the necessary modules:
 
-```cpp
+
 ***import board
 import busio
 import adafruit_aw9523***
-```
+
 
 We will also need to create an I2C object and an AW9523 object:
 
-```cpp
+
 ***i2c = busio.I2C(board.SCL, board.SDA)
 aw = adafruit_aw9523.AW9523(i2c)***
-```
+
 
 Now we can start using the AW9523 object to control its GPIOs. For example, to set GPIO 0 to high, we can use the following code:
 
-```cpp
+
 ***aw.gpio[0] = True***
-```
+
 
 Similarly, to set GPIO 0 to low, we can use the following code:
 
-```
 
 ***aw.gpio[0] = False***
-```
+
 
 We can also set the direction of the GPIOs to either input or output. To set GPIO 0 to output, we can use the following code:
 
-```
+
 
 ***aw.direction[0] = adafruit_aw9523.DIRECTION_OUTPUT***
-```
+
 
 To set GPIO 0 to input, we can use the following code:
 
-```
+
 
 ***aw.direction[0] = adafruit_aw9523.DIRECTION_INPUT***
 
-```
 
 We can read the state of an input GPIO using the following code:
 
-```
+
 
 ***state = aw.gpio[0]***
-```
+
 
 Finally, we can control the LEDs connected to the AW9523 using the following code:
 
-```
+
 
 ***aw.led[0] = True***
-```
+
 
 This will turn on the LED connected to GPIO 0. We can also turn off the LED using the following code:
 
-```
 
 ***aw.led[0] = False***
-```
+
 
 # References
 
@@ -121,5 +117,4 @@ This will turn on the LED connected to GPIO 0. We can also turn off the LED usin
 ## Pictures
 
 ![AW9523](Images/Untitled%201.png)
-
 AW9523G
