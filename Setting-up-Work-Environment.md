@@ -29,27 +29,18 @@ Once download is completed, follow the instructions posted [here](https://code.v
 
 The Remote SSH plug-in provided in Visual Studio Code allows you to work with a remote machine or device as if it were your local machine. 
 
-This means that you can edit, debug, and run code on a remote machine or device using the same interface and tools that you would use on your local machine (e.g. your laptop).
+This means that you can edit, debug, and run code on a remote machine or device using the same interface and tools that you would use on your local machine (e.g. your laptop). You can access the remote file system and copy or move files easily between machines.
 
 The plug-in works by establishing a secure SSH connection between your local machine and the remote machine or device. 
 
-Once the connection is established, you can access the remote file system, execute remote commands, and even use the remote machine's terminal directly from within Visual Studio Code.
-
-This functionality is particularly useful for developers who work with embedded systems, as it allows them to develop and debug code directly on the target hardware without the need for additional hardware or software.
-
 To use the Remote SSH plug-in, you will need to have SSH access to the remote machine or device. 
 
-You will also need to install the plug-in in Visual Studio Code and configure it to connect to the remote machine or device.
+Install the plug-in in Visual Studio Code and configure it to connect to the remote machine or device.
 
-Once the plug-in is installed and configured, you can open the remote file system, edit files, run and debug code, and access the remote terminal directly from within Visual Studio Code. 
-
-This makes it much easier to develop and debug code for embedded systems, as you can do everything from within a single, integrated development environment.
 
 ## Install Remote SSH extension
 
 [data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2730%27%20height=%2730%27/%3e](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2730%27%20height=%2730%27/%3e)
-
-how to install and use the Remote SSH extension on Visual Studio Code to connect to a target device such as a Raspberry Pi 4:
 
 1. Open Visual Studio Code on your development host machine.
 
