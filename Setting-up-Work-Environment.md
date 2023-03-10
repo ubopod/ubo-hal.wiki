@@ -38,6 +38,7 @@ To use the Remote SSH plug-in, you will need to have SSH access to the remote ma
 
 Install the plug-in in Visual Studio Code and configure it to connect to the remote machine or device.
 
+![Add Host](Images/connect-to-host.png)
 
 ## Install Remote SSH extension
 
