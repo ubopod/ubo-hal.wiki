@@ -116,5 +116,5 @@ This will turn on the LED connected to GPIO 0. We can also turn off the LED usin
 
 ## Pictures
 
-![AW9523](Images/Untitled%201.png)
+![AW9523](Images/None.png)
 AW9523G
