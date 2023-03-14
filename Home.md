@@ -9,6 +9,11 @@ Documentation for upcoming Hackathon April 7th & 8th 2023
 * rgb
 * ir
 
+# Configuration
+* [USB-C](https://github.com/ubopod/ubo-sdk/wiki/USB-C)
+* SSH
+* VNC
+
 # QT Sensors
 * [Air Quality Sensor](https://github.com/ubopod/ubo-sdk/wiki/Adafruit-Air-Quality-Sensor)
 > * PMSA003I PM2.5
