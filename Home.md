@@ -1,13 +1,18 @@
 Welcome to the ubo-sdk wiki!
 
-Documentation for upcoming Hackathon April 7th & 8th 2023
+Documentation for upcoming Hackathon April 6-8th 2023
+
+# Hello Ubo!
+* Color Ring
+* Beep Boop
+* Ambient Light
 
 # Integrated Hardware
 * temperature
 * lcd
 * audio
 * rgb
-* ir
+* [ir](https://github.com/ubopod/ubo-sdk/wiki/Infra-Red)
 
 # Configuration
 * [USB-C](https://github.com/ubopod/ubo-sdk/wiki/USB-C)
