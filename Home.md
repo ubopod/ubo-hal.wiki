@@ -13,7 +13,7 @@ Documentation for upcoming Hackathon April 6-8th 2023
 * audio
 * rgb
 * [ir](https://github.com/ubopod/ubo-sdk/wiki/Infra-Red)
-* [Trust X *Optional](https://github.com/ubopod/ubo-sdk/wiki/Trust-X)
+* [Trust X](https://github.com/ubopod/ubo-sdk/wiki/Trust-X) *Optional
 
 # Configuration
 * [USB-C](https://github.com/ubopod/ubo-sdk/wiki/USB-C)
