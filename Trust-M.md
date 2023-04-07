@@ -6,7 +6,16 @@ Adafruit Stemma QT board with chip https://www.adafruit.com/product/4351
 
 This chip could be installed internally in Ubo, and is being evaluated as external device.
 
-CLI for Linux https://github.com/Infineon/linux-optiga-trust-m
+
+
+## CLI for Linux
+
+Follow the setup here:
+https://github.com/Infineon/linux-optiga-trust-m
+
+Make sure to update the lib config per instructions `#define OPTIGA_COMMS_DEFAULT_RESET_TYPE     (1U)`
+
+### Chip Info
 
 ````
 ~/linux-optiga-trust-m $ ./bin/trustm_chipinfo 
