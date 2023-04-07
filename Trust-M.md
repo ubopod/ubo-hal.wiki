@@ -1,3 +1,7 @@
+# Infineon Technologies 
+## OPTIGA™ Trust M
+### SLS32AIA010MK
+
 Adafruit Stemma QT board with chip https://www.adafruit.com/product/4351
 
 This chip could be installed internally in Ubo, and is being evaluated as external device.
