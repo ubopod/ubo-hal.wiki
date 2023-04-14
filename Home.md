@@ -7,6 +7,13 @@ Documentation for upcoming Hackathon April 6-8th 2023
 * Beep Boop
 * Ambient Light
 
+# Starting from Scratch
+
+* Download Operation System
+* Check sha256sum ####-##-##-raspios-bullseye-arm64.img.xz  (*Optional)
+* Extract image using Archiver or tar
+* sudo dd bs=4M if=####-##-##-raspios-bullseye-arm64.img of=/dev/sdX status=progress
+
 # Integrated Hardware
 * temperature
 * lcd
